@@ -60,7 +60,6 @@ light.shadow_bias = 0.0005
 light.cast_shadows = True
 
 AmbientLight(color=color.rgba(100, 100, 100, 0.5))
-
-# --- NO GROUND PLANE ---
+
 
 app.run()
